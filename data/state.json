@@ -1,7 +1,7 @@
 {
   "version": 2,
   "initialized": true,
-  "lastRunAt": "2026-12-15T15:46:11.016Z",
+  "lastRunAt": "2026-12-16T07:37:50.870Z",
   "seenForumPosts": {
     "31171534": {
       "topicId": "2403040",
@@ -114,6 +114,22 @@
       "contentHash": "db5c5f9683321b49",
       "skippedChatter": false,
       "seenAt": "2026-12-15T15:46:11.014Z"
+    },
+    "31343771": {
+      "topicId": "2403040",
+      "title": "WoW: Forever Hotfixes - December 15, 2026",
+      "publishedAt": "2026-12-15T21:50:23.043Z",
+      "contentHash": "46536549251dddb8",
+      "skippedChatter": false,
+      "seenAt": "2026-12-16T07:37:49.486Z"
+    },
+    "31347239": {
+      "topicId": "2452302",
+      "title": "WoW: Forever Additional Raid Adjustments - December 16",
+      "publishedAt": "2026-12-16T02:13:28.609Z",
+      "contentHash": "634ae92d5b0a4893",
+      "skippedChatter": false,
+      "seenAt": "2026-12-16T07:37:50.869Z"
     }
   }
 }
