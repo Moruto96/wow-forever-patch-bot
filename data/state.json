@@ -1,7 +1,7 @@
 {
   "version": 2,
   "initialized": true,
-  "lastRunAt": "2026-12-19T02:39:15.987Z",
+  "lastRunAt": "2026-12-22T00:57:08.454Z",
   "seenForumPosts": {
     "31171534": {
       "topicId": "2403040",
@@ -154,6 +154,14 @@
       "contentHash": "a942fb073737a16b",
       "skippedChatter": false,
       "seenAt": "2026-12-19T02:39:15.985Z"
+    },
+    "31414124": {
+      "topicId": "2457893",
+      "title": "Mage Tuning Incoming - December 22",
+      "publishedAt": "2026-12-21T18:54:02.650Z",
+      "contentHash": "2ba3fb665ee64b8b",
+      "skippedChatter": false,
+      "seenAt": "2026-12-22T00:57:08.452Z"
     }
   }
 }
